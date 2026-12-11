@@ -1,0 +1,9 @@
+{
+  "format": "radar-db-backup/2",
+  "createdAt": "2026-12-11T21:02:22Z",
+  "file": "radar-db.sql.gz.enc",
+  "sizeBytes": 391578624,
+  "sha256": "af2b12fb50ef630b988a889fccd60e332c3190dd2e81fb068546aa5761619678",
+  "parts": [{"name": "radar-db.sql.gz.enc.part-aaa", "sizeBytes": 47185920, "sha256": "e70fb47e6e2e32831b6ab2e190595e5abc79507f52237912b501100a90849023"}, {"name": "radar-db.sql.gz.enc.part-aab", "sizeBytes": 47185920, "sha256": "5d04ada4f49bb05017581c49e9d7ffcb7ac5422d65aa62ee0c3e84d009c01f4c"}, {"name": "radar-db.sql.gz.enc.part-aac", "sizeBytes": 47185920, "sha256": "7f6b8b2bb268d7046416eb5263351fae69b59ff1e51d2e01f4ca0f1e2ca5663f"}, {"name": "radar-db.sql.gz.enc.part-aad", "sizeBytes": 47185920, "sha256": "7296077ee3b8b746a741383fbe864ca6490116d93959287e3bc39b378c44bd5b"}, {"name": "radar-db.sql.gz.enc.part-aae", "sizeBytes": 47185920, "sha256": "79509cc8ef000296ba26a6ebda801a8a5502a58e9701ebb623c88f915686da06"}, {"name": "radar-db.sql.gz.enc.part-aaf", "sizeBytes": 47185920, "sha256": "414fb0c3a4234effe8e83b1b4a52ed6ff2dc5e9a7349471aaf77618daeaa7c75"}, {"name": "radar-db.sql.gz.enc.part-aag", "sizeBytes": 47185920, "sha256": "86c5a76f61b883a6a7877375b3793e3f2b9ede0a1b260691a270a40834e04c36"}, {"name": "radar-db.sql.gz.enc.part-aah", "sizeBytes": 47185920, "sha256": "40a99305a5a6026ffdaa34aa3614f940c18a92da94761b992cdf7887eee8b298"}, {"name": "radar-db.sql.gz.enc.part-aai", "sizeBytes": 14091264, "sha256": "593bba984738611924aabdd62857ca5dbf50f021b15bd04724d8ec869bce44af"}],
+  "encryption": "openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -md sha256 -salt, passphrase = BACKUP_PASSPHRASE"
+}
